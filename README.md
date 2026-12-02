@@ -19,7 +19,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/nixos-config](https://gh-card.dev/repos/kidskoding/nixos-config.svg)](https://github.com/kidskoding/nixos-config)
+[![kidskoding/aoc26](https://gh-card.dev/repos/kidskoding/aoc26.svg)](https://github.com/kidskoding/aoc26)
 
 
 ## my favorite languages &#9660;
