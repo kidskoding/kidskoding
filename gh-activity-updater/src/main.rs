@@ -38,7 +38,10 @@ async fn main() -> anyhow::Result<()> {
         e.repo.name.starts_with("kidskoding/") && e.event_type == "PushEvent"
     }) {
         let repo = &event.repo.name;
-        let card_svg = format!("https://gh-card.dev/repos/{}.svg", repo);
+        let card_svg = format!(
+            "https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo={}",
+            repo.trim_start_matches("kidskoding/")
+        );
         let repo_url = format!("https://github.com/{}", repo);
 
         activity_md.push_str(&format!(
