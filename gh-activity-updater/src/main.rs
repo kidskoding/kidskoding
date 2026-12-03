@@ -5,7 +5,6 @@ use octocrab::Octocrab;
 use octocrab::Page;
 use std::fs;
 
-// ponytail: heading text keeps getting reworded by hand, so match on the phrase, not the exact line
 fn find_section_end(content: &str) -> Option<usize> {
     let mut offset = 0;
     for line in content.lines() {

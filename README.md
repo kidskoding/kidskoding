@@ -19,7 +19,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/aoc22](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=aoc22)](https://github.com/kidskoding/aoc22)
+[![kidskoding/portfolio](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=portfolio)](https://github.com/kidskoding/portfolio)
 
 
 ## my favorite languages &#9660;
