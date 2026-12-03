@@ -1,6 +1,6 @@
 extern crate dotenvy;
 
-use gh_activity_updater::simple_event::SimpleEvent;
+use gh_activity_updater::repo::Repo;
 use octocrab::Octocrab;
 use octocrab::Page;
 use std::fs;
@@ -24,27 +24,25 @@ async fn main() -> anyhow::Result<()> {
         .personal_token(token)
         .build()?;
 
-    let events: Page<SimpleEvent> = octocrab
+    let repos: Page<Repo> = octocrab
         .get(
-            "/users/kidskoding/events/public",
-            Some(&[("per_page", "100")]),
+            "/users/kidskoding/repos",
+            Some(&[("sort", "pushed"), ("per_page", "10")]),
         )
         .await?;
 
     let mut activity_md = String::new();
 
-    if let Some(event) = events.items.iter().find(|e| {
-        e.repo.name.starts_with("kidskoding/") && e.event_type == "PushEvent"
-    }) {
-        let repo = &event.repo.name;
+    if let Some(repo) = repos.items.iter().find(|r| r.name != "kidskoding") {
+        let full_name = format!("kidskoding/{}", repo.name);
         let card_svg = format!(
             "https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo={}",
-            repo.trim_start_matches("kidskoding/")
+            repo.name
         );
-        let repo_url = format!("https://github.com/{}", repo);
+        let repo_url = format!("https://github.com/{full_name}");
 
         activity_md.push_str(&format!(
-            "[![{repo}]({card_svg})]({repo_url})\n\n"
+            "[![{full_name}]({card_svg})]({repo_url})\n\n"
         ));
     }
 
