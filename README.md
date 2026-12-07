@@ -11,6 +11,8 @@ processing software via **azure databricks**, **postgres**, **cassandra**, **spa
 
 aside from being a student and an aspiring software developer, i enjoy playing lots of **billards** (games with numbers fascinate me a lot!)
 
+<img width="400" alt="me at a databricks event" src="anirudh-databricks.jpeg" />
+
 p.s. i loveeee **rusttt** 🦀🦀🦀
 
 <img width="256" height="256" alt="ferris" src="https://github.com/user-attachments/assets/ff7fb5a0-a2a8-443f-a388-3289ed627a34" />
