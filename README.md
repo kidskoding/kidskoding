@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/codepath-tip102-summer-26](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=codepath-tip102-summer-26)](https://github.com/kidskoding/codepath-tip102-summer-26)
+[![kidskoding/nixos-config](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=nixos-config)](https://github.com/kidskoding/nixos-config)
 
 
 ## my favorite languages &#9660;
