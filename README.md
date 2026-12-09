@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/kidskoding.nvim](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=kidskoding.nvim)](https://github.com/kidskoding/kidskoding.nvim)
+[![kidskoding/devenv](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=devenv)](https://github.com/kidskoding/devenv)
 
 
 ## my favorite languages &#9660;
