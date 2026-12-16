@@ -27,7 +27,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 ## my favorite languages &#9660;
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kidskoding&layout=compact)
 
-**learn more about me** [here!](https://anirudh-konidala.vercel.app/)
+**learn more about me** [here!](https://www.anirudhkonidala.dev/)
 
 ----
 
