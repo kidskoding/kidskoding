@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/dotagents](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=dotagents)](https://github.com/kidskoding/dotagents)
+[![kidskoding/portfolio](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=portfolio)](https://github.com/kidskoding/portfolio)
 
 
 ## my favorite languages &#9660;
