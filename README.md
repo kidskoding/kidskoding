@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/portfolio](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=portfolio)](https://github.com/kidskoding/portfolio)
+[![kidskoding/myleet](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=myleet)](https://github.com/kidskoding/myleet)
 
 
 ## my favorite languages &#9660;
