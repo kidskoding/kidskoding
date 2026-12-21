@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/systems-from-scratch](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=systems-from-scratch)](https://github.com/kidskoding/systems-from-scratch)
+[![kidskoding/myleet](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=myleet)](https://github.com/kidskoding/myleet)
 
 
 ## my favorite languages &#9660;
