@@ -21,7 +21,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/nixos-config](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=nixos-config)](https://github.com/kidskoding/nixos-config)
+[![kidskoding/systems-from-scratch](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=systems-from-scratch)](https://github.com/kidskoding/systems-from-scratch)
 
 
 ## my favorite languages &#9660;
