@@ -11,6 +11,8 @@ processing software via **azure databricks**, **postgres**, **cassandra**, **spa
 
 aside from being a student and an aspiring software developer, i enjoy playing lots of **billards** (games with numbers fascinate me a lot!)
 
+**learn more about me [here!](https://www.anirudhkonidala.dev/)**
+
 <img width="400" alt="me at a databricks event" src="anirudh-databricks.jpeg" />
 
 p.s. i loveeee **rusttt** 🦀🦀🦀
@@ -26,8 +28,6 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## my favorite languages &#9660;
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kidskoding&layout=compact)
-
-**learn more about me** [here!](https://www.anirudhkonidala.dev/)
 
 ----
 
