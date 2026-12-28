@@ -33,6 +33,6 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 **Daily Drivers**
 
-![Daily Drivers](https://skillicons.dev/icons?i=rust,go,py,git,docker,postgres,mongodb,linux,aws)
+<img src="icons/databricks.svg" alt="Databricks" title="Databricks" width="48" height="48"> ![Rust, Python](https://skillicons.dev/icons?i=rust,py) <img src="icons/claudecode.svg" alt="Claude Code" title="Claude Code" width="48" height="48"> ![Git, Docker, AWS, GitHub, Go, PostgreSQL, SQLite](https://skillicons.dev/icons?i=git,docker,aws,github,go,postgres,sqlite) <img src="icons/duckdb.svg" alt="DuckDB" title="DuckDB" width="48" height="48"> ![MongoDB](https://skillicons.dev/icons?i=mongodb)
 
-**Skills**: [view here!](https://github.com/kidskoding/kidskoding/blob/master/SKILLS.md)  
+**Skills**: [view here!](https://www.anirudhkonidala.dev/skills)  
