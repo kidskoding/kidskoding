@@ -23,7 +23,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/nixos-config](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=nixos-config)](https://github.com/kidskoding/nixos-config)
+[![kidskoding/ziglings](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=ziglings)](https://github.com/kidskoding/ziglings)
 
 
 ## my favorite languages &#9660;
