@@ -23,7 +23,7 @@ p.s. i loveeee **rusttt** 🦀🦀🦀
 
 ## check out what i am currently working on &#9660;
 
-[![kidskoding/ziglings](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=ziglings)](https://github.com/kidskoding/ziglings)
+[![kidskoding/django](https://github-readme-stats-fast.vercel.app/api/pin/?username=kidskoding&repo=django)](https://github.com/kidskoding/django)
 
 
 ## my favorite languages &#9660;
